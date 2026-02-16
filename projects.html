@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Marianne Louise Medrano">
+    <title>Projects - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="dark-mode-toggle" onclick="toggleDarkMode()" aria-label="Toggle dark mode">🌙</button>
+    
+    <!-- Navigation -->
+    <nav>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+            <a href="index.html">Home</a> |
+            <a href="resume.html">Resume</a> |
+            <a href="projects.html" class="active" aria-current="page">Projects</a> |
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+    <!-- Projects Header -->
+    <header id="main-content">
+        <h1>My Projects</h1>
+        <p>Check out some of my recent work and accomplishments</p>
+    </header>
+    
+    <!-- Image Slider for Featured Projects -->
+    <section>
+        <h2>Featured Projects</h2>
+        <div class="slider">
+            <div class="slides">
+                <div class="slide">
+                    <img src="oki.png" alt="Portfolio Website Project">
+                    <div class="slide-content">
+                        <h3>Personal Portfolio Website</h3>
+                        <p class="sample1">A responsive portfolio showcasing my skills and projects</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="i.png" alt="To-Do List App">
+                    <div class="slide-content">
+                        <h3>To-Do List Application</h3>
+                        <p class="sample1">Interactive task management app with local storage</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="p.png" alt="Weather App">
+                    <div class="slide-content">
+                        <h3>Weather Dashboard</h3>
+                        <p class="sample1">Real-time weather information using API integration</p>
+                    </div>
+                </div>
+                 <div class="slide">
+                    <img src="ABUDO.png" alt="Weather App">
+                    <div class="slide-content">
+                        <h3>Weather Dashboard</h3>
+                        <p class="sample1">Real-time weather information using API integration</p>
+                    </div>
+                    </div>
+
+            </div>
+            
+            <!-- Slider Controls -->
+            <button class="slider-btn prev" onclick="prevSlide()" aria-label="Previous slide">❮</button>
+            <button class="slider-btn next" onclick="nextSlide()" aria-label="Next slide">❯</button>
+            
+            <!-- Slider Dots -->
+            <div class="slider-dots">
+                <span class="dot active" onclick="goToSlide(0)"></span>
+                <span class="dot" onclick="goToSlide(1)"></span>
+                <span class="dot" onclick="goToSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+    
+    <!-- All Projects -->
+    <section id="project">
+        <h2>All Projects</h2>
+        
+        <div class="project">
+            <h3>Project 1: Personal Resume</h3>
+            <img src="oki.png" alt="Portfolio Website Screenshot" />
+            <p>As a skilled developer, I've built this interactive RESUME from the ground up using HTML, CSS, JavaScript, and frameworks like React. It showcases my coding projects, from responsive websites to full-stack applications, with clean, efficient code and seamless user experiences. Dive in to explore my technical skills, problem-solving approach, and passion for turning ideas into functional digital solutions.</p>
+            <p><strong></strong> HTML, CSS, </p>
+             <a href=" https://cdey-tqiw.vercel.app/"><button>View Project</button></a></a>
+        </div>
+        
+        <div class="project">
+            <h3>Project 2: Graphic Designer</h3>
+            <img src="i.png" alt="Task Manager App Screenshot" />
+            <p>As a passionate graphic designer, I specialize in crafting visually compelling solutions that blend creativity with strategic thinking. From branding and logo design to digital illustrations and user interfaces, I leverage tools like Adobe Creative Suite to transform ideas into impactful visuals. My work emphasizes clean aesthetics, effective communication, and user-centered design, helping clients stand out in a crowded market. Explore my portfolio to see how I bring concepts to life.</p>
+            <p><strong></strong> CANVA </p>
+           <a href="https://www.canva.com/design/DAG-WkNpOvs/9c6qGfebWeIyIYG0ZHuNcA/edit"><button>View Project</button></a></a>
+        </div>
+        
+        <div class="project">
+            <h3>Project 3: Personal Portfolio</h3>
+            <img src="p.png" alt="Weather Dashboard Screenshot" />
+            <p>A fully responsive personal portfolio website built with HTML, CSS. Features include dark mode, smooth scrolling, and form validation.</p>
+            <p><strong></strong> HTML, CSS</p>
+            <a href="https://cdey-porrrrt.vercel.app/"><button>View Project</button></a></a>
+        </div>
+
+        <div class="project">
+            <h3>Project 4: Personal GAME</h3>
+            <img src="ABUDO.png" alt="Weather Dashboard Screenshot" />
+            <p>I create this game using a html,css,java script</p>
+            <p><strong></strong> HTML, CSS , JavaScript</p>
+            <a href="https://cdey-game.vercel.app/"><button>View Project</button></a></a>
+        </div>
+    </section>
+    
+    <!-- Technical Skills -->
+    <section id="technical-skills">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>HTML5 & CSS3</li>
+            <li>UI/UX Design Principles</li>
+            <li>Git & GitHub</li>
+            <li>Web Accessibility (WCAG)</li>
+            <li>Cross-browser Compatibility</li>
+            <li>Performance Optimization</li>
+        </ul>
+    </section>
+     <!-- Contact Information -->
+    <section id="contact">
+        <h2>Contact Information</h2>
+        <div class="contact-info-grid">
+            <p class="sample"><strong>Email:</strong>abcdeydelacruz@gmail.com</p>
+            <p class="sample"><strong>LinkedIn:</strong> linkedin.com/in/abcdeydelacruz</p>
+            <p class="sample"><strong>GitHub:</strong> github.com/abcdeydelacruz</p>
+            <p class="sample"><strong>Portfolio:</strong> www.abcdeydelacruz.com</p>
+        </div>
+    
+
+    
+    </main>
+    
+
+ 
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
